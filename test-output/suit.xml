@@ -1,0 +1,13 @@
+<suite name="mrngbatch" parallel="classes">
+<test name="report" parallel="test"> 
+<classes>
+<class name="oct8.FirstTestNgclass"> 
+
+</class>
+<class name="oct8.SecondTestNG">
+</class>
+<class name="oct8.ThridTestNg">
+</class>
+</classes>
+</test>
+</suite>

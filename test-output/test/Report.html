@@ -1,0 +1,280 @@
+<html>
+<head>
+<title>TestNG:  Report</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Report</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>7/1/1</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 23 17:38:29 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>13 seconds (13345 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='oct8.ThridTestNg.purchase()'><b>purchase</b><br>Test class: oct8.ThridTestNg</td>
+<td><div><pre>org.openqa.selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression (//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[] because of the following error:
+SyntaxError: Failed to execute &apos;evaluate&apos; on &apos;Document&apos;: The string &apos;(//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[]&apos; is not a valid XPath expression.
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.0.1&apos;, java.version: &apos;25&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ee87edb75be6fc4d4ecc19308374d8d2, findElement {using=xpath, value=(//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: /var/folders/f7/6klxz7t57yd...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55935}, goog:processID: 10564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55935/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ee87edb75be6fc4d4ecc19308374d8d2
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at oct8.ThridTestNg.purchase(ThridTestNg.java:40)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 14 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1975421831", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1975421831'><pre>org.openqa.selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression (//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[] because of the following error:
+SyntaxError: Failed to execute &apos;evaluate&apos; on &apos;Document&apos;: The string &apos;(//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[]&apos; is not a valid XPath expression.
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.0.1&apos;, java.version: &apos;25&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ee87edb75be6fc4d4ecc19308374d8d2, findElement {using=xpath, value=(//a[@href=&apos;a_purchaseslist.php?cmd=resetall&apos;])[]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: /var/folders/f7/6klxz7t57yd...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55935}, goog:processID: 10564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55935/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ee87edb75be6fc4d4ecc19308374d8d2
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at oct8.ThridTestNg.purchase(ThridTestNg.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>0</td>
+<td>oct8.ThridTestNg@50eac852</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='oct8.ThridTestNg.stockitem()'><b>stockitem</b><br>Test class: oct8.ThridTestNg<br/>
+<a href="#Output-333302285" onClick='toggleBox("Output-333302285", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-333302285" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-333302285">
+executing stockitem<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.ThridTestNg@50eac852</td></tr>
+<tr>
+<td title='oct8.SecondTestNG.multiplication()'><b>multiplication</b><br>Test class: oct8.SecondTestNG<br/>
+<a href="#Output-325243714" onClick='toggleBox("Output-325243714", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-325243714" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-325243714">
+1904runner in multiplcation<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.SecondTestNG@243c4f91</td></tr>
+<tr>
+<td title='oct8.FirstTestNg.admin()'><b>admin</b><br>Test class: oct8.FirstTestNg<br/>
+<a href="#Output-1310988357" onClick='toggleBox("Output-1310988357", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1310988357" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1310988357">
+admin page<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.FirstTestNg@619713e5</td></tr>
+<tr>
+<td title='oct8.ThridTestNg.suppliers()'><b>suppliers</b><br>Test class: oct8.ThridTestNg<br/>
+<a href="#Output-1183376585" onClick='toggleBox("Output-1183376585", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1183376585" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1183376585">
+Executing suppliers<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.ThridTestNg@50eac852</td></tr>
+<tr>
+<td title='oct8.FirstTestNg.pim()'><b>pim</b><br>Test class: oct8.FirstTestNg<br/>
+<a href="#Output-2001523743" onClick='toggleBox("Output-2001523743", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2001523743" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2001523743">
+pim page<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.FirstTestNg@619713e5</td></tr>
+<tr>
+<td title='oct8.SecondTestNG.addition()'><b>addition</b><br>Test class: oct8.SecondTestNG<br/>
+<a href="#Output-75100509" onClick='toggleBox("Output-75100509", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-75100509" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-75100509">
+701runner in addition meethod<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.SecondTestNG@243c4f91</td></tr>
+<tr>
+<td title='oct8.FirstTestNg.leave()'><b>leave</b><br>Test class: oct8.FirstTestNg<br/>
+<a href="#Output-1876105093" onClick='toggleBox("Output-1876105093", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1876105093" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1876105093">
+leave page<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>oct8.FirstTestNg@619713e5</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='oct8.ThridTestNg.customers()'><b>customers</b><br>Test class: oct8.ThridTestNg</td>
+<td><div><pre>java.lang.Throwable: Method oct8.ThridTestNg.customers() on instance oct8.ThridTestNg@50eac852 depends on not successfully finished methods 
+[oct8.ThridTestNg.purchase() on instance oct8.ThridTestNg@50eac852]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace22314426", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace22314426'><pre>java.lang.Throwable: Method oct8.ThridTestNg.customers() on instance oct8.ThridTestNg@50eac852 depends on not successfully finished methods 
+[oct8.ThridTestNg.purchase() on instance oct8.ThridTestNg@50eac852]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>0</td>
+<td>oct8.ThridTestNg@50eac852</td></tr>
+</table><p>
+</body>
+</html>

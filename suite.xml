@@ -1,0 +1,11 @@
+<suite name="test" parallel="classes" thread-count="3">
+
+<test name="Report">
+        <classes>
+            <class name="oct8.FirstTestNg"/>
+            <class name="oct8.SecondTestNG"/>
+            <class name="oct8.ThridTestNg"/>
+        </classes>
+    </test>
+
+</suite>

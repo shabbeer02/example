@@ -1,0 +1,32 @@
+
+<suite parallel="classes" name="Failed suite [mrngbatch]">
+  <test thread-count="5" name="report(failed)">
+    <classes>
+      <class name="oct8.FirstTestNgclass">
+        <methods>
+          <include name="setup"/>
+          <include name="pim"/>
+          <include name="tearDown"/>
+          <include name="Admin"/>
+        </methods>
+      </class> <!-- oct8.FirstTestNgclass -->
+      <class name="oct8.ThridTestNg">
+        <methods>
+          <include name="suppliers"/>
+          <include name="stockitem"/>
+          <include name="setup"/>
+          <include name="purchase"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- oct8.ThridTestNg -->
+      <class name="oct8.SecondTestNG">
+        <methods>
+          <include name="multiplication"/>
+          <include name="addition"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- oct8.SecondTestNG -->
+    </classes>
+  </test> <!-- report(failed) -->
+</suite> <!-- Failed suite [mrngbatch] -->

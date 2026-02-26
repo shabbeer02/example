@@ -1,0 +1,18 @@
+
+<suite thread-count="3" name="Shabbeer"> 
+  <test thread-count="3" name="firstreport">
+    <classes>
+      <class name="oct8.FirstTestNgclass"/>
+    </classes>
+  </test> <!-- HTML -->
+   <test thread-count="3" name="secondreportL">
+    <classes>
+      <class name="oct8.SecondTestNG"/>
+    </classes>
+  </test> <!-- HTML -->
+  <test thread-count="3" name="Thirdreport">
+    <classes>
+      <class name="oct8.ThridTestNg"/>
+    </classes>
+  </test> <!-- HTML -->
+</suite> <!-- shabeer-->
